@@ -1,0 +1,73 @@
+# OpenAI / ChatGPT
+193.233.112.68 openai.com
+193.233.112.68 chat.openai.com
+193.233.112.68 chatgpt.com
+193.233.112.68 api.openai.com
+193.233.112.68 auth0.openai.com
+193.233.112.68 cdn.oaistatic.com
+193.233.112.68 oaistatic.com
+193.233.112.68 oaiusercontent.com
+
+# Anthropic / Claude
+193.233.112.68 anthropic.com
+193.233.112.68 claude.ai
+193.233.112.68 console.anthropic.com
+
+# Google AI
+193.233.112.68 gemini.google.com
+193.233.112.68 aistudio.google.com
+193.233.112.68 generativelanguage.googleapis.com
+193.233.112.68 makersuite.google.com
+193.233.112.68 bard.google.com
+
+# Discord и Twitch
+193.233.112.68 discord.com
+193.233.112.68 discord.gg
+193.233.112.68 discordapp.com
+193.233.112.68 twitch.tv
+
+# Cloudflare
+193.233.112.68 *.workers.dev
+193.233.112.68 *.pages.dev
+193.233.112.68 *.r2.dev
+193.233.112.68 cloudflare.com
+193.233.112.68 cloudflare-dns.com
+193.233.112.68 one.one.one.one
+
+# Платформы деплоя
+193.233.112.68 vercel.app
+193.233.112.68 vercel.com
+193.233.112.68 netlify.app
+193.233.112.68 netlify.com
+193.233.112.68 herokuapp.com
+193.233.112.68 render.com
+193.233.112.68 fly.dev
+193.233.112.68 railway.app
+193.233.112.68 glitch.me
+193.233.112.68 replit.com
+
+# Код и пакеты
+193.233.112.68 github.com
+193.233.112.68 githubusercontent.com
+193.233.112.68 github.io
+193.233.112.68 gitlab.com
+193.233.112.68 docker.io
+193.233.112.68 registry-1.docker.io
+193.233.112.68 npmjs.org
+193.233.112.68 pypi.org
+193.233.112.68 crates.io
+193.233.112.68 golang.org
+
+# Документация и API
+193.233.112.68 readthedocs.io
+193.233.112.68 swagger.io
+193.233.112.68 postman.com
+
+# Игры
+193.233.112.68 steamcommunity.com
+193.233.112.68 store.steampowered.com
+193.233.112.68 itch.io
+193.233.112.68 epicgames.com
+193.233.112.68 ea.com
+193.233.112.68 battle.net
+193.233.112.68 riotgames.com
