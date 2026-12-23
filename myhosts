@@ -13,28 +13,3 @@
 193.233.112.68 discord.gg
 
 
-# Cloudflare
-193.233.112.68 workers.dev
-193.233.112.68 pages.dev
-193.233.112.68 r2.dev
-193.233.112.68 cloudflare.com
-193.233.112.68 cloudflare-dns.com
-193.233.112.68 one.one.one.one
-
-# Платформы деплоя
-193.233.112.68 vercel.app
-193.233.112.68 vercel.com
-193.233.112.68 netlify.app
-193.233.112.68 netlify.com
-193.233.112.68 herokuapp.com
-193.233.112.68 render.com
-193.233.112.68 fly.dev
-193.233.112.68 railway.app
-193.233.112.68 glitch.me
-193.233.112.68 replit.com
-
-# Документация и API
-193.233.112.68 readthedocs.io
-193.233.112.68 swagger.io
-193.233.112.68 postman.com
-
