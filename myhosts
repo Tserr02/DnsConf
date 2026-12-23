@@ -27,9 +27,9 @@
 193.233.112.68 twitch.tv
 
 # Cloudflare
-193.233.112.68 *.workers.dev
-193.233.112.68 *.pages.dev
-193.233.112.68 *.r2.dev
+193.233.112.68 workers.dev
+193.233.112.68 pages.dev
+193.233.112.68 r2.dev
 193.233.112.68 cloudflare.com
 193.233.112.68 cloudflare-dns.com
 193.233.112.68 one.one.one.one
